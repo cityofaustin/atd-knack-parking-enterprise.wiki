@@ -9,17 +9,7 @@ At the end of the fiscal year parking enterprise will request to add `new fiscal
 *Name table Title: `Parking Citation Numbers FY 19`
 Add fields
 
-Edit
-ID
-FY
-Violation Category	
-Violation Description	
-1-Oct	
-2-Nov	
-3-Dec	
-4-Jan	
-5-Feb	
-6-Mar	
-7-Apr	
-8-May	9-Jun	10-Jul	11-Aug	12-Sep	Total
-	
+|Edit|ID|FY|Violation Category|Violation Description|1 - Oct|2- Nov|3 - Dec|4 - Jan|5 - Feb|6 - Mar|7 - Apr|8 - May|9 - Jun| 10 - Jul | 11 - Aug| 12 - Sep| Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |   |   |   |
+
